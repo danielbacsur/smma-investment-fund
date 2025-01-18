@@ -1,1 +1,1 @@
-datasets/jointherealworld/** filter=git-crypt diff=git-crypt
+**/jointherealworld/** filter=git-crypt diff=git-crypt
