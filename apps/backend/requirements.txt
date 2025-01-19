@@ -1,5 +1,7 @@
 beautifulsoup4
+langdetect
 numpy
 python-dotenv
 selenium
 torch
+tqdm
